@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+select, button {
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+#recommendations {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.movie-card {
+    background: #222;
+    padding: 10px;
+    border-radius: 8px;
+    width: 180px;
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+#suggestions {
+    background: #222;
+    width: 300px;
+    margin: auto;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.suggestion-item {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.suggestion-item:hover {
+    background: #333;
+}
